@@ -61,6 +61,11 @@ def remove(handler):
     bpy.app.handlers.frame_change_pre.remove(handler)
 
 
+@handler_loop
+def get(handler):
+    return handler
+
+
 def add():
     """ Add updater if it isn't running """
     if not is_running():
